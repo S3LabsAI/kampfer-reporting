@@ -12,6 +12,7 @@ Static hosting for The Kampfer Agency's GOAL performance reports.
 | `reports/contacted-not-quoted-2026-12-29.html` | Contacted, Not Quoted (source type, geography, age) |
 | `reports/lead-profile-2026-12-29.html` | Performance by age, gender, geography, and source type |
 | `reports/call-attempts-2026-12-29.html` | Click-to-call attempts per lead |
+| `reports/recommendations-2026-12-29.html` | Recommendations with supporting charts |
 | `vercel.json` | Vercel config (no build step, clean URLs, headers) |
 | `robots.txt` | Blocks search-engine indexing |
 
